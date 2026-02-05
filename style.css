@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(77, 14, 202);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+audio {
+   border-radius: 30px;
+   position: absolute;
+}
+video{
+ position: absolute;
+ left: 30px;
+ width: ;
+}
